@@ -1,0 +1,31 @@
+title: "Industrial AI Course"
+description: "A modular course for industry professionals covering machine-learning fundamentals, deep-learning architectures, and real-world applications in IoT, robotics, and Earth observation."
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+
+url: "https://aicourse.github.io"
+
+search_enabled: true
+heading_anchors: true
+nav_sort: case_insensitive
+color_scheme: light
+
+aux_links:
+  "GitHub":
+    - "https://github.com/aicourse/aicourse.github.io"
+
+footer_content: "Industrial AI Course &copy; 2026. Distributed under the MIT License."
+
+# Back to top link
+back_to_top: true
+back_to_top_text: "Back to top"
+
+callouts:
+  key_concepts:
+    title: Key Concepts
+    color: blue
+  warning:
+    title: Warning
+    color: red
+  tip:
+    title: Tip
+    color: green
